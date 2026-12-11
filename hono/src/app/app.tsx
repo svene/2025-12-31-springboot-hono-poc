@@ -1,5 +1,5 @@
 import {Context, Hono} from "hono";
-import {serveStatic} from 'hono/bun';
+import {serveStatic} from '@hono/bun';
 import {personRoutes} from "./personpage/personpagerouting";
 import {miscRoutes} from "./misc/miscrouting";
 import {RouteDefinition} from "./common/app-types";
